@@ -1,0 +1,10 @@
+{
+  "name": "My time track v6",
+  "short_name": "TimeTrack v6",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#b8334a",
+  "icons": []
+}
